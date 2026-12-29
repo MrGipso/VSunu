@@ -1,0 +1,49 @@
+{
+  "1": {
+    "class_type": "AudioEncoderLoader",
+    "inputs": {
+      "audio_encoder_name": "sheetsage2_bf16.safetensors"
+    },
+    "_meta": {
+      "title": "Модель"
+    }
+  },
+  "2": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": ""
+    },
+    "_meta": {
+      "title": "Песня"
+    }
+  },
+  "3": {
+    "class_type": "SheetSage2AudioToABC",
+    "inputs": {
+      "audio_encoder": [
+        "1",
+        0
+      ],
+      "audio": [
+        "2",
+        0
+      ],
+      "mode": "full"
+    },
+    "_meta": {
+      "title": "Ноты и аккорды"
+    }
+  },
+  "4": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "3",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Ноты текстом"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+You write new lyrics for an existing melody. Below is the theme and the list of song parts with the number of syllables in every line. Rules: write in the language of the theme, natural, grammatical and singable, concrete images; keep exactly the listed number of lines in each part and match the syllable count of every line as closely as possible; neighbouring lines rhyme in pairs; parts named chorus share the same words. Answer with the parts only, each one starting with its number in square brackets on its own line, for example:
+[1]
+first line
+second line
+No comments, no syllable numbers.

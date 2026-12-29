@@ -1,0 +1,167 @@
+[
+  {
+    "id": "drift",
+    "name": "Дрифт",
+    "label": "Дрифт-фонк",
+    "bpm": 160,
+    "key": "F minor",
+    "caption": "Drift phonk. Aggressive distorted TR-808 cowbell melody as the lead hook, sliding saturated 808 bass, hard clipped kick, fast trap hi-hats, chopped pitched-down Memphis vocal samples, tape hiss. Dark street racing energy at night. Short filtered intro, then a massive drop.",
+    "vocal": "Low-pitched deadpan male rap.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "brazil",
+    "name": "Бразильский",
+    "label": "Бразильский фонк",
+    "bpm": 130,
+    "key": "A minor",
+    "caption": "Brazilian phonk, funk automotivo. Pounding syncopated baile funk kick pattern, overdriven distorted bass stabs, metallic cowbell riff, sharp claps, detuned rave synth lead. Wild, hypnotic, club energy.",
+    "vocal": "Shouted male MC hook.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "memphis",
+    "name": "Мемфис",
+    "label": "Мемфис-фонк",
+    "bpm": 140,
+    "key": "C minor",
+    "caption": "Classic Memphis phonk, 90s underground tape sound, half-time feel. Lo-fi cassette hiss, dusty horror piano loop, soft cowbell pattern, deep round 808 bass, slow snare, vinyl crackle. Eerie, smoky, menacing.",
+    "vocal": "Low-pitched deadpan male rap.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "fog",
+    "name": "Атмосфера",
+    "label": "Атмосферный фонк",
+    "bpm": 145,
+    "key": "D minor",
+    "caption": "Atmospheric dark phonk, half-time. Wide ambient pads, distant ghostly choir, reverb-soaked cowbell melody, slow heavy 808 bass, sparse trap drums, rain and tape texture. Lonely foggy night city, cinematic and melancholic.",
+    "vocal": "Distant breathy female lead vocal.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "villain",
+    "name": "Злодей",
+    "label": "Оркестровый фонк",
+    "bpm": 155,
+    "key": "C minor",
+    "caption": "Epic orchestral phonk. Dramatic staccato strings, dark brass hits, gothic choir, distorted cowbell doubling the string melody, huge 808 bass, trap drums, cinematic impacts. Villain entrance, powerful and theatrical.",
+    "vocal": "Deep theatrical male lead vocal.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "slowed",
+    "name": "Slowed",
+    "label": "Slowed + reverb",
+    "bpm": 110,
+    "key": "F sharp minor",
+    "caption": "Slowed and reverb phonk. Slow heavy distorted cowbell melody drenched in reverb, deep stretched 808 bass, lazy kick and snare, warped tape wobble, pitched-down vocal chops. Heavy, sleepy, intoxicating late-night mood.",
+    "vocal": "Slow pitched-down male lead vocal.",
+    "instrumental": "Instrumental, no lead singer, no rap verses.",
+    "mix": "Loud modern master, heavy distorted 808 bass, tight punchy low end, wide stereo."
+  },
+  {
+    "id": "rock",
+    "name": "Рок",
+    "label": "Рок",
+    "bpm": 118,
+    "key": "D major",
+    "caption": "Anthemic alternative rock. Driving distorted electric guitars, solid bass guitar, big live drums, ringing lead guitar. Verses restrained, choruses wide open and stadium-sized.",
+    "vocal": "Powerful raspy male lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "synth",
+    "name": "Синтвейв",
+    "label": "Синтвейв",
+    "bpm": 108,
+    "key": "A minor",
+    "caption": "80s synthwave. Bright analog lead synth, pulsing arpeggiated bass, gated reverb snare, lush pads, chorus electric guitar. Night highway, nostalgic and cinematic.",
+    "vocal": "Smooth male lead vocal with chorus effect.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "lofi",
+    "name": "Lo-fi",
+    "label": "Lo-fi",
+    "bpm": 82,
+    "key": "F major",
+    "caption": "Lo-fi hip-hop. Soft felt piano melody, warm Rhodes chords, dusty swung drums, mellow upright bass, vinyl crackle. Cozy rainy evening, calm study mood.",
+    "vocal": "Soft close female lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "epic",
+    "name": "Эпик",
+    "label": "Эпический оркестр",
+    "bpm": 90,
+    "key": "D minor",
+    "caption": "Epic orchestral trailer music. The melody starts on a solo French horn and grows into full strings and brass, with taiko drums, timpani, wordless choir pads and huge cinematic impacts. Heroic, majestic.",
+    "vocal": "Soaring female lead vocal with choir.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "metal",
+    "name": "Метал",
+    "label": "Симфо-метал",
+    "bpm": 132,
+    "key": "D minor",
+    "caption": "Symphonic power metal. Fast double-kick drums, heavy down-tuned rhythm guitars, orchestral strings, choir pads, melodic guitar leads. Triumphant and dramatic.",
+    "vocal": "Soaring clear operatic female lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "folk",
+    "name": "Фолк",
+    "label": "Акустический фолк",
+    "bpm": 88,
+    "key": "G major",
+    "caption": "Intimate acoustic folk ballad. Fingerpicked acoustic guitar, soft violin, light hand percussion, upright bass. Close, natural room sound, sincere and hopeful.",
+    "vocal": "Tender warm female lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "reggae",
+    "name": "Регги",
+    "label": "Регги",
+    "bpm": 80,
+    "key": "G major",
+    "caption": "Sunny roots reggae. Offbeat skank guitar, bubbling organ, deep round bass line, one-drop drums, small horn section answers. Laid-back beach mood.",
+    "vocal": "Relaxed warm male lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "jazz",
+    "name": "Джаз",
+    "label": "Джаз",
+    "bpm": 104,
+    "key": "B flat major",
+    "caption": "Late-night jazz quartet. Warm tenor saxophone melody, swinging brushed drums, walking upright bass and tasteful piano comping. Small smoky club, elegant live recording.",
+    "vocal": "Smoky low female lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  },
+  {
+    "id": "house",
+    "name": "Хаус",
+    "label": "Хаус",
+    "bpm": 124,
+    "key": "A minor",
+    "caption": "Melodic festival house. Four-on-the-floor kick, sidechained supersaw chords, plucky synth lead, deep bass, uplifting build-ups and euphoric drops. Clean radio-ready sound.",
+    "vocal": "Bright emotional female lead vocal.",
+    "instrumental": "Instrumental, no vocals, no singing.",
+    "mix": "Polished full modern mix."
+  }
+]

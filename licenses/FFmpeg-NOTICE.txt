@@ -1,0 +1,11 @@
+The Windows version of VSunu includes ffmpeg.exe. The Linux version uses the ffmpeg package of the system.
+
+This software uses code of FFmpeg (https://ffmpeg.org) licensed under the LGPLv2.1.
+FFmpeg 9.1, source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+It is built without GPL and nonfree parts and contains only audio formats.
+
+LAME 3.100 (https://lame.sourceforge.io), LGPL, is linked into it for MP3 encoding.
+Source: https://crates.io/crates/mp3lame-sys/0.2.1 (folder "lame")
+
+Both are unmodified. The exact build command is in tools/ffmpeg-windows.sh of the VSunu sources.
+You may replace engine\ffmpeg.exe with your own build.

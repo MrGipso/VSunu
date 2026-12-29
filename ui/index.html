@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>VSunu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><i><b></b><b></b><b></b></i>VSunu</div>
+  <nav id="nav"></nav>
+  <div id="status" class="gpu"></div>
+  <p class="made">Музыка: <button class="link" data-link="ace">ACE Music</button></p>
+</aside>
+
+<main>
+  <div id="offline" class="banner" hidden></div>
+
+  <section class="view" id="setup">
+    <div class="start">
+      <h1 id="setupTitle"></h1>
+      <p class="lead" id="setupText"></p>
+      <dl>
+        <dt>Видеокарта</dt><dd id="setupGpu"></dd>
+        <dt>Куда скачать</dt><dd><span class="path" id="setupFolder"></span><span class="hint" id="setupFree"></span><button class="link" id="setupChoose" data-setup="choose">Другая папка</button></dd>
+      </dl>
+      <div class="load" id="setupBar" role="progressbar" aria-label="Скачано" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+      <p class="step-text" id="setupStep"></p>
+      <p class="problem" id="setupError" role="alert"></p>
+      <button class="go" id="setupMain" data-setup="main"></button>
+      <p class="hint">Модели: <button class="link" data-link="ace">ACE Music</button>, <button class="link" data-link="sheet">SheetSage2</button>, <button class="link" data-link="whisper">Whisper</button>. Скачивая их, ты принимаешь <button class="link" data-link="licenses">условия использования</button>.</p>
+      <p id="setupComfy"><button class="link" data-setup="comfy">У меня уже есть ComfyUI</button></p>
+    </div>
+  </section>
+
+  <section class="view" id="cover">
+    <form class="comp" id="coverForm">
+      <div>
+        <div class="row"><span class="label">Стили</span><button type="button" class="link" id="allStyles"></button></div>
+        <div class="chips" id="coverStyles"></div>
+      </div>
+      <input type="text" id="custom" aria-label="Свой стиль словами" placeholder="Свой стиль: блюз с губной гармошкой">
+      <div>
+        <span class="label">Голос</span>
+        <div class="seg" id="coverVoice" role="group" aria-label="Голос">
+          <button type="button" data-value="style">По стилю</button>
+          <button type="button" data-value="male">Мужской</button>
+          <button type="button" data-value="female">Женский</button>
+          <button type="button" data-value="none">Без слов</button>
+        </div>
+        <p class="hint" id="voiceHint"></p>
+      </div>
+      <div>
+        <span class="label">Темп</span>
+        <div class="seg" id="coverTempo" role="group" aria-label="Темп">
+          <button type="button" data-value="style">Под стиль</button>
+          <button type="button" data-value="own" id="ownTempo">Как в песне</button>
+        </div>
+      </div>
+      <div id="coverEngineRow">
+        <span class="label">Модель</span>
+        <div class="seg" id="coverEngine" role="group" aria-label="Модель">
+          <button type="button" data-value="ace">ACE Music</button>
+          <button type="button" data-value="yue2">YuE2</button>
+          <button type="button" data-value="both">Обе</button>
+        </div>
+        <p class="hint" id="coverHint"></p>
+      </div>
+      <div class="row">
+        <span>Вариантов каждого</span>
+        <div class="step"><button type="button" id="coverLess" aria-label="Меньше">−</button><b id="coverCount"></b><button type="button" id="coverMore" aria-label="Больше">+</button></div>
+      </div>
+      <button class="go" id="coverGo"></button>
+    </form>
+    <div class="out">
+      <div id="source"></div>
+      <div id="coverJobs"></div>
+      <div id="covers"></div>
+      <div id="notes"></div>
+    </div>
+  </section>
+
+  <section class="view" id="create">
+    <form class="comp" id="form">
+      <div class="seg" id="mode" role="group" aria-label="Режим">
+        <button type="button" data-value="simple">Просто</button>
+        <button type="button" data-value="full">Подробно</button>
+      </div>
+      <div>
+        <label for="idea">О чём трек и как он звучит</label>
+        <textarea id="idea" rows="3" placeholder="Ночная гонка по мокрому городу, злой ковбелл, тяжёлый бас"></textarea>
+      </div>
+      <div>
+        <span class="label">Стиль</span>
+        <div class="chips" id="styles"></div>
+      </div>
+      <div class="full">
+        <button type="button" class="pill wide" id="fill">Заполнить по идее</button>
+        <div><label for="title">Название</label><input type="text" id="title" placeholder="Придумается само"></div>
+        <div><label for="caption">Описание звука, лучше по-английски</label><textarea id="caption" rows="3" placeholder="Возьмётся из стиля и идеи"></textarea></div>
+        <div class="three">
+          <div><label for="bpm">Темп</label><input type="number" id="bpm" min="40" max="240" placeholder="сам"></div>
+          <div><label for="key">Тональность</label><input type="text" id="key" placeholder="F minor"></div>
+          <div><label for="seed">Seed</label><input type="number" id="seed" min="0" max="4294967295" placeholder="любой"></div>
+        </div>
+      </div>
+      <div class="row"><span id="voiceLabel">С вокалом</span><button type="button" class="sw" id="voice" role="switch" aria-labelledby="voiceLabel"></button></div>
+      <div id="lyricsRow"><label for="lyrics">Текст песни</label><textarea id="lyrics" rows="7"></textarea></div>
+      <div id="engineRow">
+        <span class="label">Модель</span>
+        <div class="seg" id="engine" role="group" aria-label="Модель">
+          <button type="button" data-value="ace">ACE Music</button>
+          <button type="button" data-value="yue2">YuE2</button>
+          <button type="button" data-value="both">Обе</button>
+        </div>
+        <p class="hint" id="engineHint"></p>
+      </div>
+      <div>
+        <span class="label">Длительность</span>
+        <div class="seg" id="duration" role="group" aria-label="Длительность">
+          <button type="button" data-value="60">1 мин</button>
+          <button type="button" data-value="120">2 мин</button>
+          <button type="button" data-value="180">3 мин</button>
+          <button type="button" data-value="240">4 мин</button>
+        </div>
+      </div>
+      <div class="row">
+        <span>Вариантов</span>
+        <div class="step"><button type="button" id="less" aria-label="Меньше">−</button><b id="count"></b><button type="button" id="more" aria-label="Больше">+</button></div>
+      </div>
+      <button class="go" id="go"></button>
+    </form>
+    <div class="out">
+      <div id="hero"></div>
+      <div id="jobs"></div>
+      <div id="feed"></div>
+    </div>
+  </section>
+
+  <section class="view" id="library">
+    <div class="head"><h2>Библиотека</h2>
+      <div class="acts"><button class="pill" id="import">Добавить файлы</button><button class="pill" data-act="folder">Открыть папку</button></div>
+    </div>
+    <div class="filters"><input type="text" id="find" placeholder="Название, стиль или слова" aria-label="Поиск"><span id="filters"></span></div>
+    <div id="grid"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="now" id="now"></div>
+  <div class="ctl" id="ctl"></div>
+  <div class="wave" id="wave" role="slider" tabindex="0" aria-label="Место в треке" aria-valuemin="0"></div>
+  <span class="time" id="time"></span>
+  <input type="range" id="volume" min="0" max="1" step="0.01" aria-label="Громкость">
+</footer>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>Настройки</h2>
+    <div>
+      <span class="label">Чем делать музыку</span>
+      <div class="seg" id="backend" role="group" aria-label="Чем делать музыку">
+        <button type="button" data-value="builtin">Встроенный движок</button>
+        <button type="button" data-value="comfy">ComfyUI</button>
+      </div>
+      <p class="hint" id="backendHint"></p>
+    </div>
+    <div class="onlyBuiltin"><span class="label">Папка с моделями</span><p id="modelsFolder" class="path"></p><button type="button" class="link" id="openSetup">Модели и видеокарта</button></div>
+    <div class="onlyComfy"><label for="url">Адрес ComfyUI</label><input type="text" id="url" spellcheck="false"></div>
+    <div class="onlyComfy"><label for="command">Команда запуска ComfyUI</label><input type="text" id="command" spellcheck="false"><p class="hint">Её выполнит кнопка «Запустить». При выходе VSunu закроет ComfyUI, если запускал его сам и очередь пуста.</p></div>
+    <div><span class="label">Папка с треками</span><p id="folder" class="path"></p><button type="button" class="link" id="chooseMusic">Другая папка</button></div>
+    <div><span class="label">О программе</span><p class="hint">Музыку делает <button type="button" class="link" data-link="ace">ACE Music</button>, ноты снимает <button type="button" class="link" data-link="sheet">SheetSage2</button>, слова слушает <button type="button" class="link" data-link="whisper">Whisper</button>. Всё это считает движок <button type="button" class="link" data-link="engine">audio.cpp</button>. <button type="button" class="link" data-link="licenses">Лицензии</button></p></div>
+    <p class="hint bad" id="settingsError"></p>
+    <div class="acts end"><button class="pill" value="cancel">Отмена</button><button class="pill main" id="saveSettings" value="save">Сохранить</button></div>
+  </form>
+</dialog>
+
+<dialog id="renaming">
+  <form method="dialog">
+    <h2>Переименовать</h2>
+    <div><label for="newTitle">Название</label><input type="text" id="newTitle"></div>
+    <div class="acts end"><button class="pill" value="cancel">Отмена</button><button class="pill main" id="saveTitle" value="save">Переименовать</button></div>
+  </form>
+</dialog>
+
+<dialog id="words">
+  <form method="dialog">
+    <h2>Новые слова</h2>
+    <div><label for="theme">О чём петь</label><textarea id="theme" rows="3" placeholder="Дед чинит старую Волгу, с юмором"></textarea><p class="hint">Gemma напишет текст под эту мелодию. Старые слова заменятся.</p></div>
+    <div class="acts end"><button class="pill" value="cancel">Отмена</button><button class="pill main" id="writeWords" value="save">Написать</button></div>
+  </form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<audio id="audio" preload="auto"></audio>
+<script src="app.js"></script>
+<script src="setup.js"></script>
+<script src="cover.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Главное окно",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-open", "dialog:allow-save", "dialog:allow-message", "dialog:allow-ask"]
+}
